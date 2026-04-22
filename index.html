@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mathew’s Environmental Management Job Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Mathew’s Environmental Management Job Tracker</h1>
+    <p>Only roles aligned with environmental management, assessment, planning, and environmental data (A.Ag → P.Ag).</p>
+  </header>
+
+  <section id="filters">
+    <h2>Filters</h2>
+    <div class="filter-row">
+      <label>Category:</label>
+      <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="Management">Management</option>
+        <option value="Assessment">Assessment</option>
+        <option value="Planning">Planning</option>
+        <option value="Data">Data</option>
+      </select>
+
+      <label>Tier:</label>
+      <select id="tierFilter">
+        <option value="all">All</option>
+        <option value="1">Tier 1</option>
+        <option value="2">Tier 2</option>
+        <option value="3">Tier 3</option>
+      </select>
+
+      <label>Status:</label>
+      <select id="statusFilter">
+        <option value="active">Active</option>
+        <option value="new">New (last 7 days)</option>
+        <option value="closing">Closing soon</option>
+        <option value="all">All</option>
+      </select>
+    </div>
+  </section>
+
+  <main>
+    <section id="dashboard">
+      <h2>Active Roles</h2>
+      <div id="jobList" class="job-list"></div>
+    </section>
+
+    <section id="excluded">
+      <h2>Excluded Roles Log</h2>
+      <p>Roles filtered out as technician, field, contaminated sites, Indigenous engagement, or construction monitoring.</p>
+      <ul id="excludedList"></ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built for Mathew’s A.Ag → P.Ag path in environmental management, assessment, planning, and data.</p>
+  </footer>
+
+  <script src="jobs.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
