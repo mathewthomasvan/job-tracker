@@ -1,3 +1,15 @@
+let jobs = [];
+
+fetch("https://jobtracker-backend-three.vercel.app/jobs")
+  .then(res => res.json())
+  .then(data => {
+    jobs = data;
+    renderJobs();
+  })
+  .catch(err => {
+    console.error("Failed to load jobs from backend:", err);
+  });
+
 const jobListEl = document.getElementById('jobList');
 const excludedListEl = document.getElementById('excludedList');
 
